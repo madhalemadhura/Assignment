@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Sunbeam Infotech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fc;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: rgb(116, 52, 6);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 22px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #042275;
+        }
+
+        /* Banner */
+        .banner {
+            background: linear-gradient(120deg, #dbeafe, #bfdbfe);
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .banner h1 {
+            color: #042275;
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .banner p {
+            font-size: 19px;
+            color: #444;
+            line-height: 1.7;
+        }
+
+        .banner a {
+            display: inline-block;
+            background-color: #042275;
+            color: white;
+            text-decoration: none;
+            padding: 13px 28px;
+            margin-top: 25px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .banner a:hover {
+            background-color: rgb(116, 52, 6);
+        }
+
+        /* Welcome Section */
+        .container {
+            max-width: 1150px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #042275;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666;
+            line-height: 1.8;
+            font-size: 16px;
+            max-width: 900px;
+            margin: 0 auto 45px;
+        }
+
+        /* Feature Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px 22px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .card-icon {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            color: #042275;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Courses Section */
+        .course-section {
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .course-section h2 {
+            margin-bottom: 15px;
+        }
+
+        .course-section p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        .course-section a {
+            display: inline-block;
+            background-color: #042275;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            margin-top: 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .course-section a:hover {
+            background-color: rgb(116, 52, 6);
+        }
+
+        /* Bottom Message */
+        .message {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+            margin-top: 55px;
+            border-radius: 12px;
+        }
+
+        .message h2 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .message p {
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .card-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .banner h1 {
+                font-size: 32px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sunbeam Infotech</h1>
+        <p>IT Training Institute</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="addimision.html">Admission</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>Welcome to Sunbeam Infotech</h1>
+
+        <p>
+            Learn New Technologies, Develop Your Skills<br>
+            And Build a Successful Future With Us.
+        </p>
+
+        <a href="courses.html">Explore Our Courses</a>
+    </section>
+
+    <!-- Welcome Section -->
+    <section class="container">
+
+        <h2>Welcome to Sunbeam Infotech</h2>
+
+        <p class="intro">
+            Sunbeam Infotech focuses on technical education
+            and professional skill development. Explore
+            technology courses and develop the knowledge
+            needed to prepare for opportunities in the IT industry.
+        </p>
+
+        <!-- Features -->
+        <div class="card-grid">
+
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Expert Learning</h3>
+                <p>
+                    Develop technical knowledge and
+                    understand important programming concepts.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🎓</div>
+                <h3>Practical Training</h3>
+                <p>
+                    Improve your skills through practical
+                    learning and technology-based activities.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🚀</div>
+                <h3>Career Growth</h3>
+                <p>
+                    Build your technical skills and
+                    prepare for future career opportunities.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Courses Section -->
+        <div class="course-section">
+            <h2>Explore Our Courses</h2>
+
+            <p>
+                Discover different IT courses and start
+                learning new technologies.
+            </p>
+
+            <a href="courses.html">View All Courses</a>
+        </div>
+
+        <!-- Bottom Message -->
+        <div class="message">
+            <h2>Start Your Learning Journey Today!</h2>
+
+            <p>
+                Improve your knowledge, learn new skills
+                and move towards your career goals.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        <p>Learn Today, Lead Tomorrow</p>
+    </footer>
+
+</body>
+</html>

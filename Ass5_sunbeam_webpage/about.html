@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - Sunbeam Infotech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fc;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: rgb(116, 52, 6);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 22px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #042275;
+        }
+
+        /* Banner */
+        .banner {
+            background: linear-gradient(120deg, #dbeafe, #bfdbfe);
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .banner h1 {
+            color: #042275;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        /* About Section */
+        .container {
+            max-width: 1150px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #042275;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .about-content {
+            background-color: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            margin-bottom: 45px;
+            text-align: center;
+        }
+
+        .about-content p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        /* Mission Vision Goal Cards */
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        .about-card {
+            background-color: white;
+            padding: 30px 22px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .about-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .about-icon {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .about-card h3 {
+            color: #042275;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .about-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Why Choose Us */
+        .why-section {
+            background-color: white;
+            padding: 35px;
+            margin-top: 45px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .why-section h2 {
+            color: #042275;
+            margin-bottom: 20px;
+        }
+
+        .why-section p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        /* Bottom Section */
+        .message {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+            border-radius: 12px;
+        }
+
+        .message h2 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .message p {
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .banner h1 {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                padding: 12px;
+            }
+
+            .about-content,
+            .why-section {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sunbeam Infotech</h1>
+        <p>IT Training Institute</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="addimision.html">Admission</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>About Us</h1>
+        <p>Know More About Sunbeam Infotech</p>
+    </section>
+
+    <!-- About Content -->
+    <section class="container">
+
+        <div class="about-content">
+            <h2>Who We Are</h2>
+
+            <p>
+                Sunbeam Infotech is an IT training institute
+                focused on providing technical education
+                and professional skill development.
+            </p>
+
+            <p>
+                We aim to help students improve their technical
+                knowledge, gain practical experience and prepare
+                for career opportunities in the IT industry.
+            </p>
+        </div>
+
+        <!-- Mission Vision Goal -->
+        <h2>Our Mission, Vision and Goal</h2>
+
+        <div class="about-grid">
+
+            <div class="about-card">
+                <div class="about-icon">🎯</div>
+                <h3>Our Mission</h3>
+                <p>
+                    To provide quality technical education
+                    and help students develop skills for
+                    successful careers.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">👁️</div>
+                <h3>Our Vision</h3>
+                <p>
+                    To create a learning environment where
+                    students can grow, innovate and achieve
+                    their professional goals.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">🏆</div>
+                <h3>Our Goal</h3>
+                <p>
+                    To encourage practical learning,
+                    technical knowledge and continuous
+                    improvement among students.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Why Choose Us -->
+        <div class="why-section">
+            <h2>Why Choose Sunbeam Infotech?</h2>
+
+            <p>
+                We focus on technical learning, practical knowledge
+                and skill development. Our aim is to help students
+                understand new technologies and prepare for
+                professional opportunities.
+            </p>
+        </div>
+
+        <!-- Bottom Message -->
+        <div class="message">
+            <h2>Build Your Future With Us!</h2>
+            <p>
+                Learn new technologies and take the next
+                step towards your IT career.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        <p>Learn Today, Lead Tomorrow</p>
+    </footer>
+
+</body>
+</html>

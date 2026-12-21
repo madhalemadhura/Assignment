@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courses - Sunbeam Infotech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fc;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 8px;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: rgb(116, 52, 6);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 22px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #042275;
+        }
+
+        /* Banner */
+        .banner {
+            background: linear-gradient(120deg, #dbeafe, #bfdbfe);
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .banner h1 {
+            color: #042275;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        /* Courses Section */
+        .container {
+            max-width: 1150px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #042275;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        /* Course Cards */
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .course-card {
+            background-color: white;
+            padding: 30px 22px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .course-icon {
+            font-size: 42px;
+            margin-bottom: 18px;
+        }
+
+        .course-card h3 {
+            color: #042275;
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .course-card p {
+            color: #666;
+            line-height: 1.7;
+            min-height: 75px;
+        }
+
+        .course-card a {
+            display: inline-block;
+            background-color: #042275;
+            color: white;
+            text-decoration: none;
+            padding: 11px 22px;
+            margin-top: 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .course-card a:hover {
+            background-color: rgb(116, 52, 6);
+        }
+
+        /* Bottom Section */
+        .message {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+            border-radius: 12px;
+        }
+
+        .message h2 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .message p {
+            line-height: 1.7;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .course-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .banner h1 {
+                font-size: 30px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .course-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sunbeam Infotech</h1>
+        <p>IT Training Institute</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="addimision.html">Admission</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>Our Courses</h1>
+        <p>Learn New Skills and Build Your Future With Technology</p>
+    </section>
+
+    <!-- Courses -->
+    <section class="container">
+
+        <h2>Explore Our Courses</h2>
+
+        <p class="intro">
+            Discover a range of technology courses designed
+            to develop your programming skills and prepare
+            you for the IT industry.
+        </p>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <div class="course-icon">☕</div>
+                <h3>Java Programming</h3>
+                <p>
+                    Learn Java fundamentals, object-oriented
+                    programming and application development.
+                </p>
+                <a href="addimision.html">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🐍</div>
+                <h3>Python Programming</h3>
+                <p>
+                    Understand Python basics, programming
+                    concepts and practical applications.
+                </p>
+                <a href="addimision.html">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>
+                    Learn HTML, CSS, JavaScript and create
+                    attractive and responsive websites.
+                </p>
+                <a href="addimision.html">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📊</div>
+                <h3>Data Science</h3>
+                <p>
+                    Explore data analysis, statistics,
+                    visualization and machine learning.
+                </p>
+                <a href="addimision.html">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">☁️</div>
+                <h3>Cloud Computing</h3>
+                <p>
+                    Understand cloud technologies,
+                    cloud platforms and deployment concepts.
+                </p>
+                <a href="addimision.html">Learn More</a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🗄️</div>
+                <h3>Database Management</h3>
+                <p>
+                    Learn SQL, database concepts,
+                    queries and data management.
+                </p>
+                <a href="addimision.html">Learn More</a>
+            </div>
+
+        </div>
+
+        <div class="message">
+            <h2>Choose Your Career Path Today!</h2>
+            <p>
+                Start learning new technologies and take
+                the next step towards your IT career.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        <p>Learn Today, Lead Tomorrow</p>
+    </footer>
+
+</body>
+</html>

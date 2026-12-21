@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Sunbeam Infotech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fc;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 8px;
+            
+        }
+
+        /* Navbar */
+        nav {
+            background-color: rgb(116, 52, 6);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 22px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #042275;
+        }
+
+        /* Banner */
+        .banner {
+            background: linear-gradient(120deg, #dbeafe, #bfdbfe);
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .banner h1 {
+            color: #042275;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 18px;
+            color: #444;
+        }
+
+        /* Contact Section */
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #042275;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .intro {
+            text-align: center;
+            color: #666;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        /* Contact Cards */
+        .contact-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 35px 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .card .icon {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #042275;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Bottom Section */
+        .message {
+            background-color: #042275;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+            margin-top: 45px;
+            border-radius: 12px;
+        }
+
+        .message h2 {
+            color: white;
+            margin-bottom: 12px;
+        }
+
+        .message p {
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .banner h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                padding: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sunbeam Infotech</h1>
+        <p>IT Training Institute</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="addimision.html">Admission</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner">
+        <h1>Contact Us</h1>
+        <p>We are always ready to help you build your IT career.</p>
+    </section>
+
+    <!-- Contact Details -->
+    <section class="container">
+
+        <h2>Get In Touch</h2>
+
+        <p class="intro">
+            Have questions about our courses or admissions?
+            Contact us using the details below.
+            We will be happy to help you.
+        </p>
+
+        <div class="contact-cards">
+
+            <div class="card">
+                <div class="icon">📍</div>
+                <h3>Our Location</h3>
+                <p>
+                    Sunbeam Infotech , Hinjewadi phase 2, Pune<br>
+                    Maharashtra, India
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">✉️</div>
+                <h3>Email Us</h3>
+                <p>
+                    info@sunbeaminfo.com
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📞</div>
+                <h3>Call Us</h3>
+                <p>
+                    Contact our institute<br>
+                    for phone details.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="message">
+            <h2>Start Your IT Journey With Us!</h2>
+            <p>
+                Explore our courses and take the first step
+                towards a successful career in technology.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        <p>Learn Today, Lead Tomorrow</p>
+    </footer>
+
+</body>
+</html>
